@@ -1,0 +1,10 @@
+.App {
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+section {
+  position: relative;
+  z-index: 1;
+}
